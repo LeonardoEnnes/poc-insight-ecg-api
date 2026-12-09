@@ -5,6 +5,7 @@ from app.infrastructure.ia.base import LLMProvider
 from app.schemas.fhir_schema import FHIRObservation
 from app.core.signal_processor import SignalProcessor
 from app.core.risk_classifier import RiskClassifier
+from app.core.config import settings
 
 class EcgService:
     # MAX_SIGNAL_POINTS = 30000 # numero chumbado de pontos de sinal que o modelo de IA consegue processar -> descomente caso ocorrer algum problema
