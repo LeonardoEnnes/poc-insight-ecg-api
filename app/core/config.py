@@ -6,6 +6,9 @@ class Settings(BaseSettings):
     AI_API_KEY: str = ""
     AI_MODEL_NAME: str
     IF_API: str = ""
+    
+    # Fatiamento clínico: máximo de pontos analisados por requisição (ver .env.example)
+    MAX_SIGNAL_POINTS: int = 30000
 
     # Segundo provedor (OpenAI) - só é obrigatório se AI_PROVIDER="openai"
     OPENAI_API_KEY: str = ""

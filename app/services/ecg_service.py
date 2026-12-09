@@ -7,7 +7,8 @@ from app.core.signal_processor import SignalProcessor
 from app.core.risk_classifier import RiskClassifier
 
 class EcgService:
-    MAX_SIGNAL_POINTS = 30000
+    # MAX_SIGNAL_POINTS = 30000 # numero chumbado de pontos de sinal que o modelo de IA consegue processar -> descomente caso ocorrer algum problema
+    MAX_SIGNAL_POINTS = settings.MAX_SIGNAL_POINTS
 
     @classmethod
     async def process_data_for_ai(
