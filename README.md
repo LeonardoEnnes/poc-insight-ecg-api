@@ -72,24 +72,24 @@ cp .env.example .env
 ```
    Edite o `.env` com a sua chave:
 ```bash
-AI_PROVIDER=gemini
+AI_PROVIDER=gemini # selecione o provedor
 AI_API_KEY=COLE_SUA_CHAVE_AQUI
-# Confira o nome atual do modelo na documentação do provedor
+# Confira o nome atual do modelo na documentação do provedor escolhido
 AI_MODEL_NAME=gemini-3.8-flash
 ```
    A chave do Gemini é gerada no [Google AI Studio](https://aistudio.google.com/app/api-keys). Para usar a OpenAI, defina `AI_PROVIDER=openai`, `OPENAI_API_KEY` e `OPENAI_MODEL_NAME`.
  
-   Todas as variáveis disponíveis:
- 
-   | Variável | Obrigatória | Padrão | Descrição |
-   |---|---|---|---|
-   | `AI_PROVIDER` | Não | `gemini` | Provedor de LLM: `gemini` ou `openai` |
-   | `AI_API_KEY` | Sim (Gemini) | — | Chave da API do Gemini |
-   | `AI_MODEL_NAME` | Sim | — | Nome do modelo do Gemini (ex.: `gemini-3.8-flash`) |
-   | `OPENAI_API_KEY` | Sim (OpenAI) | — | Chave da API da OpenAI |
-   | `OPENAI_MODEL_NAME` | Não | `gpt-4o-mini` | Modelo da OpenAI |
-   | `IF_API` | Não | — | URL do servidor FHIR BioFASS |
-   | `MAX_SIGNAL_POINTS` | Não | `30000` | Limite do fatiamento clínico: máximo de pontos do sinal analisados por requisição |
+    Todas as variáveis disponíveis:
+
+   | Variável | Padrão | Descrição |
+   |---|---|---|
+   | `AI_PROVIDER` | `gemini` | Provedor de LLM: `gemini` ou `openai` |
+   | `AI_API_KEY` | — | Chave da API do Gemini (necessária com `AI_PROVIDER=gemini`) |
+   | `AI_MODEL_NAME` | — | Nome do modelo do Gemini, ex.: `gemini-3.8-flash` (obrigatória) |
+   | `OPENAI_API_KEY` | — | Chave da API da OpenAI (necessária com `AI_PROVIDER=openai`) |
+   | `OPENAI_MODEL_NAME` | `gpt-4o-mini` | Modelo da OpenAI |
+   | `IF_API` | — | URL do servidor FHIR BioFASS |
+   | `MAX_SIGNAL_POINTS` | `30000` | Limite do fatiamento clínico: máximo de pontos do sinal analisados por requisição |
  
 3. Suba a aplicação:
 ```bash
